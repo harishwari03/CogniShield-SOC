@@ -1,4 +1,4 @@
-# CogniShield-SOC
+# AI-SENTINEL:REAL-TIME NETWORK SECURITY & FORENSIC ANALYSIS
 AI-Powered Network Forensis System using Python,Scapy, and Local LLM (Ollama).
 CogniShield SOC is a full-stack security tool that captures live network traffic and uses a *Local LLM (Llama 3 via Ollama)* to provide instant forensic analysis.
 
